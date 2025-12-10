@@ -1,0 +1,6 @@
+.DS_Store
+*.bin
+*.elf
+.pio/
+build/
+config.txt
