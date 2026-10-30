@@ -1,4 +1,5 @@
 # Changelog
 
 ## Unreleased
-- Added `.gitignore`, SD card `config.example.txt`, and maintenance docs
+- Added `.gitignore` and `config.example.txt`
+- Added SD card, Arduino/PlatformIO build, Gemini API, and troubleshooting docs
